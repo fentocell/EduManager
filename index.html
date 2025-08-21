@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Alunos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+    <h1>Cadastro de Alunos</h1>
+
+    <!-- Formulário -->
+    <form id="form-aluno" class="form-grid">
+        <input type="text" id="nome" placeholder="Nome" required>
+        <input type="text" id="curso" placeholder="Curso" required>
+        <input type="number" id="idade" placeholder="Idade" required>
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <!-- Campo de busca -->
+    <input type="text" id="buscar" placeholder="Pesquisar por nome ou matrícula">
+
+    <!-- Tabela -->
+    <div class="table-container">
+        <table>
+            <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Matrícula</th>
+                <th>Curso</th>
+                <th>Idade</th>
+                <th>Ações</th>
+            </tr>
+            </thead>
+            <tbody id="lista-alunos"></tbody>
+        </table>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
